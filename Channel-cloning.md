@@ -1,4 +1,6 @@
-Channel cloning is an unsupported feature of EFB. It is possible to clone one of the existing official slave channels to log-in more accounts of the same platform. What you need to do is to extend the channel class, and assign it a different name, emoji and ID.
+Channel cloning is an unsupported feature of EFB, compatible since version 1.3.2.
+
+It is possible to clone one of the existing official slave channels to log-in more accounts of the same platform. What you need to do is to extend the channel class, and assign it a different name, emoji and ID.
 
 For example, to clone _EFB WeChat Slave_, you can create a new file called `plugins/ews_clone.py`:
 
