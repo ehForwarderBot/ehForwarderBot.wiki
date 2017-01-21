@@ -64,6 +64,13 @@ python3 daemon.py start
 
 扫描完成之后，手机上会显示「网页微信已登录」，这是因为 EFB 微信从端使用了网页版微信的接口。当终端显示：Start auto replying. 时，即代表登陆成功，这时候就可以按下 Ctrl + C 来隐藏输出了。
 
+#重启 EFB
+
+
+```
+python3 daemon.py restart
+
+```
 
 
 
