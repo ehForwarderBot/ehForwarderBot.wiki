@@ -24,7 +24,7 @@ _More introduction, check here:_ [_EFB Telgram Master - Document_](http://ehforw
 Create a Python document by using:
 `vi /root/weather.py`
 Variables should be defined:   
-`{YOUR_OWN_API_TOKEN_HERE}`, `{YOUR_OWN_LOCATION}`_(eg: beijing)_ and `{YOUR_LINKED_GROUP_NAME}`_(nickname, eg: 家)_  
+`{YOUR_OWN_API_TOKEN_HERE}`_(You could get your own API token here: [Thinkpage](http://thinkpage.cn/))_, `{YOUR_OWN_LOCATION}`_(eg: beijing)_ and `{YOUR_LINKED_GROUP_NAME}`_(nickname, eg: 家)_  
 ```
 #! /usr/bin/python
 # -*- coding: utf-8 -*-
