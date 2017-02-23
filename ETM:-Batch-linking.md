@@ -37,7 +37,7 @@ for s in slaves:
 Now use whatever way to filter out the list of chats you want to link, for example I want to link all user chats with "nano" in its name.
 
 ```python
-fchats = [i for i in chats if "nano" in i['chat_name']]
+fchats = [i for i in chats if "nano" in i['chat_name'] and "user" == i['type'].lower()]
 ```
 
 Now, link all chats to a Telegram group, say `eh_telegram_slave.-2147483647`
