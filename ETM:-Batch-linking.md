@@ -52,3 +52,32 @@ for i in fchats:
 ```
 
 Now all chats in the list is link to the chosen group. You can turn off this session (usually `^C` will do) and restart EFB in the normal way.
+
+
+##### Bonus: link all EWS MP
+```python
+mps = slaves['eh_wechat_slave'].itchat.get_mps()
+```
+
+```python
+l = []
+```
+
+```python
+for i in mps:
+    l.append("eh_wechat_slave.%s" % slaves['eh_wechat_slave'].get_uid(
+        UserName=i['UserName'], 
+        NickName=slaves['eh_wechat_slave']._wechat_html_unescape(i['NickName']), 
+        alias=slaves['eh_wechat_slave']._wechat_html_unescape(i.get("RemarkName", None)),
+        Uin=i.get("Uin", None))
+    )
+```
+
+```python
+from plugins.eh_telegram_master import db
+```
+
+```python
+for i in l:
+    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid=l)
+```
