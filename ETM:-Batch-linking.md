@@ -48,7 +48,7 @@ from plugins.eh_telegram_master import db
 
 ```python
 for i in fchats:
-    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid="%s.%s" % (i['channel_id'], i['chat_uid']))
+    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid="%s.%s" % (i['channel_id'], i['chat_uid']), multiple_slave=True)
 ```
 
 Now all chats in the list is link to the chosen group. You can turn off this session (usually `^C` will do) and restart EFB in the normal way.
@@ -79,5 +79,5 @@ from plugins.eh_telegram_master import db
 
 ```python
 for i in l:
-    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid=l)
+    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid=l, multiple_slave=True)
 ```
