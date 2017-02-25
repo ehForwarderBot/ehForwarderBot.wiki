@@ -79,5 +79,5 @@ from plugins.eh_telegram_master import db
 
 ```python
 for i in l:
-    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid=i, multiple_slave=True)
+    db.add_chat_assoc(master_uid="eh_telegram_master.-2147483647", slave_uid=i, multiple_slave=True)
 ```
