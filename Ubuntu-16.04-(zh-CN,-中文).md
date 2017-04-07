@@ -10,8 +10,7 @@ sudo apt-get install python3.5 libopus0 ffmpeg libmagic1 python3-pip git nano
 #下载源码并安装 Python 依赖
 
 ```bash
-git clone https://github.com/blueset/ehForwarderBot.git
-cd ehForwarderBot
+git clone https://github.com/blueset/ehForwarderBot.git && cd ehForwarderBot
 pip3 install -r requirements.txt
 ```
 
@@ -43,8 +42,7 @@ extra - 获取更多功能
 首先创建存储用文件夹并赋予其权限。回到 VPS 上 ehForwarderBot 目录。（不出意外的话你应该还在这个目录）
 
 ```bash
-mkdir storage
-chmod 777 storage
+mkdir -m 777 storage
 ```
 
 然后复制并编辑配置文件。
