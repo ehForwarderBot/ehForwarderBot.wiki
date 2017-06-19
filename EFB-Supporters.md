@@ -1,0 +1,23 @@
+[Donate to me](https://ehforwarderbot.readthedocs.io/en/latest/donations/)
+
+* 绵绵: CNY 10.00
+* tolves&jiamin: CNY 40.00
+* DrayChou: CNY 2.33
+* Fwolf: CNY 6.60
+* 毒薬: CNY 8.88
+* gloomy-ghost: CNY 10.00
+* zong meng: CNY 10.00
+* MinWei: CNY 100.00
+* Anonymous EFB User: CNY 50.00
+* gloomy-ghost: CNY 10.00
+* Anonymous EFB User: CNY 10.00
+* zangev5: CNY 6.66
+* Anonymous EFB User: CNY 25.00
+* W: CNY 16.66
+* dozilla: AUD 2.33
+* AkiraAvA: CNY 66.60
+* Soyer: CNY 7.00
+* 小朝: CNY 6.66
+* Jack: CNY 50.00
+* 海棠姐姐: CNY 66.60
+* izumi: CNY 23.33
