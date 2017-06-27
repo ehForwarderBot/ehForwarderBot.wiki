@@ -21,3 +21,4 @@
 * Jack: CNY 50.00
 * 海棠姐姐: CNY 66.60
 * izumi: CNY 23.33
+* Zola Zhou: USD 10.00
