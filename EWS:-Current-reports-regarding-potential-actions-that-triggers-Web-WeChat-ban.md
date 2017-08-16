@@ -1,0 +1,33 @@
+## Background
+Since March 2017, access to Web WeChat of some accounts is started to be banned. Those who has their account banned since May onwards has no report of getting unbanned. It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
+
+## Possible triggers
+According to the community, some hypotheses are made on the mechanism used Web WeChat.
+* Overly long online time: an obvious feature of program-controlled account.
+* Unusual message frequency or pattern, applicable to normal group bots.
+* Different GeoIP or other geographical feature between mobile client and web log in.
+* Frequent change of IP used in Web WeChat.
+* Other features from popular Web WeChat libraries, e.g.: User Agent of `itchat` in Python.
+
+## Possible mitigation
+* Always log out Web WeChat from your mobile client.
+* Irregularly log out your Web WeChat
+
+Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.com/dongweiming/wechat-admin#%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E5%BD%93%E5%89%8D%E7%99%BB%E5%BD%95%E7%8E%AF%E5%A2%83%E5%BC%82%E5%B8%B8%E4%B8%BA%E4%BA%86%E4%BD%A0%E7%9A%84%E5%B8%90%E5%8F%B7%E5%AE%89%E5%85%A8%E6%9A%82%E6%97%B6%E4%B8%8D%E8%83%BD%E7%99%BB%E5%BD%95):
+
+* Use another User Agent string other than the one offered by `itchat`.
+* Lower your frequency of sending out message to groups.
+* Avoid using "welcome message" or similar feature in groups (N/A to EWS)
+* Stop using Web WeChat for a while when you are prompted for CAPTCHA.
+
+## References and Related Issues
+* https://github.com/Chatie/wechaty/issues/603
+* https://github.com/geeeeeeeeek/electronic-wechat/issues/515
+* https://github.com/liuwons/wxBot/issues/255
+* https://github.com/nodeWechat/wechat4u/issues/218
+* https://github.com/littlecodersh/ItChat/issues/420
+* https://github.com/littlecodersh/ItChat/issues/427
+* https://github.com/littlecodersh/ItChat/issues/419
+* https://github.com/sjdy521/Mojo-Weixin/issues/125
+* https://github.com/Chatie/wechaty/issues/603
+* `wechatircd` author reported his account is banned.
