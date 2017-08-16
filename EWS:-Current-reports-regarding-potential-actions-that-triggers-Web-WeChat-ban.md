@@ -1,5 +1,5 @@
 ## Background
-Since March 2017, access to Web WeChat of some accounts is started to be banned. Those who has their account banned since May onwards has no report of getting unbanned. It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
+Since March 2017, access to Web WeChat of some accounts is started to be banned. **Those who has their account banned since May onwards has no report of getting unbanned.** It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
 
 ## Possible triggers
 According to the community, some hypotheses are made on the mechanism used Web WeChat.
