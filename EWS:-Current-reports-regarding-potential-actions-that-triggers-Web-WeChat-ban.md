@@ -31,3 +31,4 @@ Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.c
 * https://github.com/sjdy521/Mojo-Weixin/issues/125
 * https://github.com/Chatie/wechaty/issues/603
 * `wechatircd` author reported his account is banned.
+* EFB-EWS users' feedback.
