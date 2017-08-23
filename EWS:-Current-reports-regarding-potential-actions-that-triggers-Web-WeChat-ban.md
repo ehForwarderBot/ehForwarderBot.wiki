@@ -12,6 +12,7 @@ According to the community, some hypotheses are made on the mechanism used Web W
 ## Possible mitigation
 * Always log out Web WeChat from your mobile client.
 * Irregularly log out your Web WeChat
+* Avoid moving to another server if current one is working.
 
 Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.com/dongweiming/wechat-admin#%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E5%BD%93%E5%89%8D%E7%99%BB%E5%BD%95%E7%8E%AF%E5%A2%83%E5%BC%82%E5%B8%B8%E4%B8%BA%E4%BA%86%E4%BD%A0%E7%9A%84%E5%B8%90%E5%8F%B7%E5%AE%89%E5%85%A8%E6%9A%82%E6%97%B6%E4%B8%8D%E8%83%BD%E7%99%BB%E5%BD%95):
 
