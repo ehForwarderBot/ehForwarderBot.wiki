@@ -1,5 +1,5 @@
 ## Background
-Since March 2017, access to Web WeChat of some accounts is started to be banned. **Those who has their account banned since May onwards has no report of getting unbanned.** It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
+Since March 2017, access to Web WeChat of some accounts is started to be banned. **Those who has their account banned since May onwards has hardly any report of getting unbanned.** It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
 
 ## Possible triggers
 According to the community, some hypotheses are made on the mechanism used Web WeChat.
@@ -20,6 +20,10 @@ Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.c
 * Lower your frequency of sending out message to groups.
 * Avoid using "welcome message" or similar feature in groups (N/A to EWS)
 * Stop using Web WeChat for a while when you are prompted for CAPTCHA.
+
+# Successful reports
+* User `@liwanglin12` reported that he has restored his access since ban in 21 June. By sending a ticket to the WeChat Team, reporting lost and unfreeze the account, and switching to Tencent Cloud, he successfully restored access to Web WeChat in 24 hours. However, using similar procedure, the result is not reproduced with his friend's account. <br>
+_Reference: EFB Support Group chat log since 29 August 2017 11:32 UTC._
 
 ## References and Related Issues
 * https://github.com/Chatie/wechaty/issues/603
