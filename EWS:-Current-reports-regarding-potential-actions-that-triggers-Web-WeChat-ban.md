@@ -22,7 +22,7 @@ Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.c
 * Stop using Web WeChat for a while when you are prompted for CAPTCHA.
 
 ## Successful reports
-* User `@liwanglin12` reported that he has restored his access since ban in 21 June. By sending a ticket to the WeChat Team, reporting lost and unfreeze the account, and switching to Tencent Cloud, he successfully restored access to Web WeChat in 24 hours. However, using similar procedure, the result is not reproduced with his friend's account. <br>
+* User `@l***2` reported that he has restored his access since ban in 21 June. By sending a ticket to the WeChat Team, reporting lost and unfreeze the account, and switching to Tencent Cloud, he successfully restored access to Web WeChat in 24 hours. However, using similar procedure, the result is not reproduced with his friend's account. <br>
 _Reference: EFB Support Group chat log since 29 August 2017 11:32 UTC._
 
 ## References and Related Issues
