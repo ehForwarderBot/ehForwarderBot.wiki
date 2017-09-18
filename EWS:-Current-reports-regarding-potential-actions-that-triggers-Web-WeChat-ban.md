@@ -1,5 +1,5 @@
 ## Background
-Since March 2017, access to Web WeChat of some accounts is started to be banned. **Those who has their account banned since May onwards has hardly any report of getting unbanned.** It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
+Since March 2017, access to Web WeChat of some accounts is started to be banned. **Those who has their account banned since May onwards had a few reports of getting unbanned.** It is suspected Web WeChat has implemented some mechanisms to detect access from non-standard users.
 
 ## Possible triggers
 According to the community, some hypotheses are made on the mechanism used Web WeChat.
@@ -10,6 +10,7 @@ According to the community, some hypotheses are made on the mechanism used Web W
 * Other features from popular Web WeChat libraries, e.g.: User Agent of `itchat` in Python.
 
 ## Possible mitigation
+* When turning off your EWS, and logging out your Web WeChat, delete `itchat.pkl` before using EWS again.
 * Always log out Web WeChat from your mobile client.
 * Irregularly log out your Web WeChat
 * Avoid moving to another server if current one is working.
@@ -24,6 +25,10 @@ Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.c
 ## Success reports
 * User `@l***2` reported that he has restored his access since ban in 21 June. By sending a ticket to the WeChat Team, reporting lost and unfreeze the account, and switching to Tencent Cloud, he successfully restored access to Web WeChat in 24 hours. However, using similar procedure, the result is not reproduced with his friend's account. <br>
 _Reference: EFB Support Group chat log since 29 August 2017 11:32 UTC._
+* Several other cases of unban are observed after 1 to 2 months of ban.
+    * Scavin (16 Sep 2017)
+    * jqqqqqqqq (11 Sep 2017)
+    * etc.
 
 ## References and Related Issues
 * https://github.com/Chatie/wechaty/issues/603
