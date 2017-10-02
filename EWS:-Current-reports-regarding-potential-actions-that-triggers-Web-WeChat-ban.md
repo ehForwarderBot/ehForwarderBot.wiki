@@ -26,8 +26,9 @@ Some other strategies suggested by [`dongweiming/wechat-admin`](https://github.c
 * User `@l***2` reported that he has restored his access since ban in 21 June. By sending a ticket to the WeChat Team, reporting lost and unfreeze the account, and switching to Tencent Cloud, he successfully restored access to Web WeChat in 24 hours. However, using similar procedure, the result is not reproduced with his friend's account. <br>
 _Reference: EFB Support Group chat log since 29 August 2017 11:32 UTC._
 * Several other cases of unban are observed after 1 to 2 months of ban.
-    * Scavin (16 Sep 2017)
-    * jqqqqqqqq (11 Sep 2017)
+    * Scavin (Chat log, 16 Sep 2017)
+    * jqqqqqqqq (Chat log, 11 Sep 2017)
+    * [sutra](https://github.com/littlecodersh/ItChat/issues/402#issuecomment-333378658)
     * etc.
 
 ## References and Related Issues
