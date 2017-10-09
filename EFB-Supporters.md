@@ -22,3 +22,4 @@
 * 海棠姐姐: CNY 66.60
 * izumi: CNY 23.33
 * Zola Zhou: USD 10.00
+* Jianhao Zhang: USD 5.00
