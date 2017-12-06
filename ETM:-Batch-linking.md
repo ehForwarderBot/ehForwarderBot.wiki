@@ -3,7 +3,7 @@
 
 ## Requirements
 * Enable flag: `multiple_slave_chats`
-* Have your Telegram target chat ID, it should looks like `eh_telegram_slave.-2147483647`.
+* Have your Telegram target chat ID, it should looks like `eh_telegram_master.-2147483647`.
 * Your ETM bot must be inside the group.
 
 ## Steps
@@ -40,7 +40,7 @@ Now use whatever way to filter out the list of chats you want to link, for examp
 fchats = [i for i in chats if "nano" in i['chat_name'] and "user" == i['type'].lower()]
 ```
 
-Now, link all chats to a Telegram group, say `eh_telegram_slave.-2147483647`
+Now, link all chats to a Telegram group, say `eh_telegram_master.-2147483647`
 
 ```python
 from plugins.eh_telegram_master import db
@@ -48,7 +48,7 @@ from plugins.eh_telegram_master import db
 
 ```python
 for i in fchats:
-    db.add_chat_assoc(master_uid="eh_telegram_slave.-2147483647", slave_uid="%s.%s" % (i['channel_id'], i['chat_uid']), multiple_slave=True)
+    db.add_chat_assoc(master_uid="eh_telegram_master.-2147483647", slave_uid="%s.%s" % (i['channel_id'], i['chat_uid']), multiple_slave=True)
 ```
 
 Now all chats in the list is link to the chosen group. You can turn off this session (usually `^C` will do) and restart EFB in the normal way.
