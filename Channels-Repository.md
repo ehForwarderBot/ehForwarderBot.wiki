@@ -15,7 +15,7 @@
   Link: https://github.com/blueset/efb-fb-messenger-slave
 
 # Middlewares
-* _Middlewares goes here._
+* _Middlewares go here._
 <!--
 * **Middleware Title**  
   Author: [Author](author)  
