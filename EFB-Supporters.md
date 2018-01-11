@@ -1,4 +1,4 @@
-[Donate to me](https://ehforwarderbot.readthedocs.io/en/latest/donations/)
+[Donate to me](https://ehforwarderbot.readthedocs.io/en/stable/donations/)
 
 * 绵绵: CNY 10.00
 * tolves&jiamin: CNY 40.00
