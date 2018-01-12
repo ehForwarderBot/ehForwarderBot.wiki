@@ -1,3 +1,5 @@
+> Based on EFB 1.x
+
 ## TO:
 Send a message of tomorrow's weather forcast of a specifield city to a person or a group on Wechat automatically.  
 For instance, your family members 😄.  
