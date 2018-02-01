@@ -1,8 +1,8 @@
-[Channels Repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository)  
-[Cloning and extending modules](https://github.com/blueset/ehForwarderBot/wiki/Channel-cloning-and-extending-(2.x))  
-[Docker image](https://github.com/blueset/ehForwarderBot/wiki/Community-maintained-Docker-image)  
-[Related articles](https://github.com/blueset/ehForwarderBot/wiki/Related-Links)  
-[Supporters](https://github.com/blueset/ehForwarderBot/wiki/EFB-Supporters)
+* [Channels Repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository)
+* [Cloning and extending modules](https://github.com/blueset/ehForwarderBot/wiki/Channel-cloning-and-extending-(2.x))
+* [Docker image](https://github.com/blueset/ehForwarderBot/wiki/Community-maintained-Docker-image)
+* [Related articles](https://github.com/blueset/ehForwarderBot/wiki/Related-Links)
+* [Supporters](https://github.com/blueset/ehForwarderBot/wiki/EFB-Supporters)
 <details><summary>1.x entries archive</summary>
 * [Channel cloning (1.x)](https://github.com/blueset/ehForwarderBot/wiki/Channel-cloning-(1.x))
 * [Daily weather forecast to WeChat](https://github.com/blueset/ehForwarderBot/wiki/Daily-weather-forecast-to-WeChat)
