@@ -15,12 +15,10 @@
   Link: https://github.com/blueset/efb-fb-messenger-slave
 
 # Middlewares
-* _Middlewares go here._
-<!--
-* **Middleware Title**  
-  Author: [Author](author)  
-  Middleware ID: `middleware`  
-  Link: https://example.com
--->
+* **EFB GPG Middleware**  
+  Author: [Eana Hufwe]  
+  Middleware ID: `blueset.gpg`  
+  Link: https://github.com/blueset/efb-gpg-middleware
+
 
 [Eana Hufwe]: https://1a23.com
