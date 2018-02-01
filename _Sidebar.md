@@ -1,4 +1,4 @@
-* [Channels Repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository）
+* [Channels Repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository)
 * [Cloning and extending modules](https://github.com/blueset/ehForwarderBot/wiki/Channel-cloning-and-extending-(2.x))
 * [Docker image](https://github.com/blueset/ehForwarderBot/wiki/Community-maintained-Docker-image)
 * [Related articles](https://github.com/blueset/ehForwarderBot/wiki/Related-Links)
