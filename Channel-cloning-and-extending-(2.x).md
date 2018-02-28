@@ -1,6 +1,8 @@
 > Written by Eana Hufwe for v2.0.0
 
-By cloning an existing slave channel, you can manage multiple accounts from the same IM platform using the same master channel. This is done by extending the channel class and overriding the channel ID, you can also modify a channel locally in this way.
+By cloning an existing slave channel, you can ~~manage multiple accounts from the same IM platform using the same master channel~~. This is done by extending the channel class and overriding the channel ID, you can also modify a channel locally in this way.
+
+> Note: To have multiple accounts with the same channel, use "Instance ID". 
 
 It should work for most channels, but it depends on channels' implementation.
 
