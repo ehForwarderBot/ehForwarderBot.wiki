@@ -24,3 +24,4 @@
 * Zola Zhou: USD 10.00
 * Jianhao Zhang: USD 5.00
 * 高 一凡: USD 5.00
+* Wang Yiding: USD 1.00
