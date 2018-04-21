@@ -25,3 +25,4 @@
 * Jianhao Zhang: USD 5.00
 * 高 一凡: USD 5.00
 * Wang Yiding: USD 1.00
+* 袁 颢宁: USD 10.00
