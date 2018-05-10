@@ -26,3 +26,4 @@
 * 高 一凡: USD 5.00
 * Wang Yiding: USD 1.00
 * Mike Yuan: USD 10.00
+* Yiding Wang: USD 10.00
