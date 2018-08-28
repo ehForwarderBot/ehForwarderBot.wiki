@@ -19,6 +19,9 @@
   Author: [Eana Hufwe]  
   Middleware ID: `blueset.gpg`  
   Link: https://github.com/blueset/efb-gpg-middleware
-
+* **EFB Filter Middleware**  
+  Author: [Zhishan Zhang]  
+  Middleware ID: `zhangzhishan.filter`  
+  Link: https://github.com/zhangzhishan/efb-filter-middleware
 
 [Eana Hufwe]: https://1a23.com
