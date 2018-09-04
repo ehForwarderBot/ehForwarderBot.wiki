@@ -28,3 +28,7 @@
 * Mike Yuan: USD 10.00
 * Yiding Wang: USD 10.00
 * Anonymous EFB User: CNY 50.00
+* Ryan: CNY 10.00
+* 竹鹤: CNY 10.00
+* Anonymous EFB User: CNY 22.64
+* 潜伏神经元: CNY 20.00
