@@ -8,3 +8,9 @@
   _(EH Forwarder Bot – 在 Telegram 收发「微信」消息)_
 * [Livc: Telegram — the true definition of IM](https://livc.io/177)
   _(Telegram——真正定义即时通讯)_
+
+## Demo modules
+- [`hhhhh.hhhhh.HHHHH`][hhhhh] (How the Heck are those Horrible Hobgoblins Haunting your ETM)  
+  Example of how to monkey patch a specific channel using middleware.
+
+[hhhhh]: https://gist.github.com/blueset/fb24572e24a11fa450f7531cdd6d7016
