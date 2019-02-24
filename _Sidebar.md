@@ -1,6 +1,6 @@
-* [Channels Repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository)
+* [Modules Repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository)
 * [Cloning and extending modules](https://github.com/blueset/ehForwarderBot/wiki/Channel-cloning-and-extending-(2.x))
-* [Related articles](https://github.com/blueset/ehForwarderBot/wiki/Related-Links)
+* [Relevant links](https://github.com/blueset/ehForwarderBot/wiki/Relevant-Links)
 * [Supporters](https://github.com/blueset/ehForwarderBot/wiki/EFB-Supporters)
 <details><summary>1.x entries archive</summary>
 
