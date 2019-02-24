@@ -18,8 +18,8 @@ Environment='EFB_PROFILE=default' 'LANG=en_US.UTF-8' 'PYTHONIOENCODING=utf_8' 'E
 ExecStart=/usr/local/bin/ehforwarderbot --verbose --profile=${EFB_PROFILE}
 Restart=on-abort
 KillSignal=SIGINT
-StandardOutput=journal+file:/var/log/efb.debug
-StardardError=journal+file:/var/log/efb.error
+StandardOutput=journal
+StardardError=journal
 
 [Install]
 WantedBy=multi-user.target
