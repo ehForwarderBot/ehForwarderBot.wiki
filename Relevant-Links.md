@@ -12,5 +12,8 @@
 ## Demo modules
 - [`hhhhh.hhhhh.HHHHH`][hhhhh] (How the Heck are those Horrible Hobgoblins Haunting your ETM)  
   Example of how to monkey patch a specific channel using middleware.
+- [`filter.FilterMiddleware`][filter]  
+  A demo of advanced user interaction with master channel through a message filter middleware
 
 [hhhhh]: https://gist.github.com/blueset/fb24572e24a11fa450f7531cdd6d7016
+[filter]: https://gist.github.com/blueset/0084ab142e2213bca50d81d08753e564
