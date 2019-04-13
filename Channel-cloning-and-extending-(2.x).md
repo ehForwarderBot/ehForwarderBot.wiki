@@ -1,10 +1,10 @@
 > Written by Eana Hufwe for v2.0.0
 
-By cloning an existing slave channel, you can ~~manage multiple accounts from the same IM platform using the same master channel~~. This is done by extending the channel class and overriding the channel ID, you can also modify a channel locally in this way.
+By cloning an existing module, you can make changes to the existing code and override methods and behaviors of a module. This is done by extending the module class and overriding the module ID, you can also modify a module locally in this way.
 
 > Note: To have multiple accounts with the same channel, use "Instance ID". 
 
-It should work for most channels, but it depends on channels' implementation.
+It should work for most modules, depending on their implementations.
 
 ## Example
 This example is simplified for just cloning a channel with minimum modifications. If you want to make further changes, please refer to the documentation for details.
