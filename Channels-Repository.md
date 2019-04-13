@@ -1,3 +1,7 @@
+This is a list of known modules for EH Forwarder Bot compatible with version 2.
+
+Feel free to add new modules to the list.
+
 # Master Channels
 * **EFB Telegram Master Channel (ETM)**  
   Author: [Eana Hufwe]  
@@ -30,3 +34,43 @@
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
+
+---
+
+## Scripts and Containers (e.g. Docker)
+This is a list of installation scripts that includes EFB and two or more of the modules mentioned above. 
+
+Note that the authors or maintainers of the following resources can be different from those of the modules.
+
+* **[`mikubill/efbwechat`] (Docker image)**  
+  Includes: Telegram Master, WeChat Slave  
+  Maintained by [mikubill]
+* **[`jemyzhang/docker-ehforwarderbot`] (Dockerfile)**  
+  Includes: Telegram Master, WeChat Slave  
+  Maintained by [JemyZhang]
+* **[`vastpeng/Docker-Hub/ehforwarderbot`] (Docker-compose)**  
+  Includes: Telegram Master, WeChat Slave, QQ Slave  
+  Maintained by [Vast Peng]
+* **[`Earth-Online/efb-qq-coolq-docker`] (Docker-compose)**  
+  Includes: Telegram Master, QQ Slave  
+  Maintained by [地球online]
+* **[`bao3/ehforwarderbot2wechat`] (Docker image)**  
+  Includes: Telegram Master, WeChat Slave  
+  Maintained by [bao3]
+* **[`scavin/docker-efbv2`] (Docker image)**  
+  Includes: Telegram Master, WeChat Slave  
+  Maintained by [scavin]
+
+
+[`mikubill/efbwechat`]: https://hub.docker.com/r/mikubill/efbwechat
+[mikubill]: https://hub.docker.com/u/mikubill
+[`jemyzhang/docker-ehforwarderbot`]: https://github.com/jemyzhang/docker-ehforwarderbot
+[JemyZhang]: https://github.com/jemyzhang
+[`vastpeng/Docker-Hub/ehforwarderbot`]: https://github.com/vastpeng/Docker-Hub/tree/master/ehforwarderbot
+[Vast Peng]: https://github.com/vastpeng
+[`Earth-Online/efb-qq-coolq-docker`]: https://github.com/Earth-Online/efb-qq-coolq-docker
+[地球online]: https://github.com/Earth-Online
+[`bao3/ehforwarderbot2wechat`]: https://hub.docker.com/r/bao3/ehforwarderbot2wechat
+[bao3]: https://hub.docker.com/u/bao3
+[`scavin/docker-efbv2`]: https://hub.docker.com/r/scavin/docker-efbv2/
+[scavin]: https://hub.docker.com/u/scavin
