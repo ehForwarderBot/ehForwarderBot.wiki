@@ -6,11 +6,11 @@ This is an incomplete list of alternative installation methods contributed by th
 > Dockerfile/Docker image/containers/docker-compose or anything similar that contains *any module* shall be listed in the [modules repository] page instead.
 
 - [**AUR: `python-ehforwarderbot-git`**][aur-efb-git]  
-  Maintained by [@specter119]  
+  Maintained by [KeLiu]  
   Installs the latest version from GitHub, and a systemd service.  
   [Docs][aur-efb-git-docs].
 
 [modules repository]: https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository
 [aur-efb-git]: https://aur.archlinux.org/packages/python-ehforwarderbot-git/
-[@specter119]: https://github.com/specter119
+[KeLiu]: https://github.com/specter119
 [aur-efb-git-docs]: https://github.com/blueset/ehForwarderBot/issues/165
