@@ -31,20 +31,20 @@ Feel free to add new modules to the list.
   Author: Zhishan Zhang  
   Middleware ID: `zhangzhishan.filter`  
   Link: https://github.com/zhangzhishan/efb-filter-middleware
-* **EFB MsgBlocker Middleware**
-  Description: Manage filters and block some types of messages.
-  Author: catbaron
-  Middleware ID: `catbaron.message_blocker`
+* **EFB MsgBlocker Middleware**  
+  Description: Manage filters and block some types of messages.  
+  Author: catbaron  
+  Middleware ID: `catbaron.message_blocker`  
   Link: https://github.com/catbaron0/efb-msg_blocker-middleware
-* **EFB Sticker2Img Middleware**
-  Description: Convert stickers/png/gif to jpeg image. 
-  Author: catbaron
-  Middleware ID: `catbaron.sticker2img`
+* **EFB Sticker2Img Middleware**  
+  Description: Convert stickers/png/gif to jpeg image.   
+  Author: catbaron  
+  Middleware ID: `catbaron.sticker2img`  
   Link: https://github.com/catbaron0/efb-sticker2img-middleware
-* **EFB LinkPreview Middleware**
-  Description: Generate link preview for the first url in a message. 
-  Author: catbaron
-  Middleware ID: `catbaron.link_preview`
+* **EFB LinkPreview Middleware**  
+  Description: Generate link preview for the first url in a message.   
+  Author: catbaron  
+  Middleware ID: `catbaron.link_preview`  
   Link: https://github.com/catbaron0/efb-link_preview-middleware
 
 [Eana Hufwe]: https://1a23.com
