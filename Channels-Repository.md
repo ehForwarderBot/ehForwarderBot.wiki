@@ -46,6 +46,11 @@ Feel free to add new modules to the list.
   Author: catbaron  
   Middleware ID: `catbaron.link_preview`  
   Link: https://github.com/catbaron0/efb-link_preview-middleware
+* **EFB VoiceRecog Middleware**  
+  Description: Recognize content of voice messges.   
+  Author: catbaron  
+  Middleware ID: `catbaron.voice_recog`  
+  Link: https://github.com/catbaron0/efb-voice_recog-middleware
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
