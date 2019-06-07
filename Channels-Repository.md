@@ -51,6 +51,11 @@ Feel free to add new modules to the list.
   Author: catbaron  
   Middleware ID: `catbaron.voice_recog`  
   Link: https://github.com/catbaron0/efb-voice_recog-middleware
+* **EFB SearchMessage Middleware**  
+  Description: Search message in chat history by key words (for Chinese).   
+  Author: catbaron  
+  Middleware ID: `catbaron.search_msg`  
+  Link: https://github.com/catbaron0/efb-search_msg-middleware
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
