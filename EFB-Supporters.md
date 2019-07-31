@@ -32,3 +32,4 @@
 * 竹鹤: CNY 10.00
 * Anonymous EFB User: CNY 22.64
 * 潜伏神经元: CNY 20.00
+* Anonymous EFB User(: CNY 23.33
