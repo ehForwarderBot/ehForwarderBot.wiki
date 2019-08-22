@@ -3,7 +3,7 @@
 
 **Change your running profile, language, and data path accordingly.**
 
-`/lib/systemd/system/ehforwarderbot.service`
+`/etc/systemd/system/ehforwarderbot.service`
 
 ```ini
 [Unit]
@@ -23,6 +23,5 @@ StardardError=journal
 
 [Install]
 WantedBy=multi-user.target
-Alias=efb
-Alias=ehforwarderbot
+Alias=efb.service
 ```
