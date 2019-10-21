@@ -1,4 +1,4 @@
-[Donate to me](https://ehforwarderbot.readthedocs.io/en/latest/donate.html)
+Donate to Eana Hufwe via the <kbd>:heart: Sponsor</kbd> button above.
 
 * 绵绵: CNY 10.00
 * tolves&jiamin: CNY 40.00
