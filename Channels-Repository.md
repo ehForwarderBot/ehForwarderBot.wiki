@@ -6,17 +6,17 @@ Feel free to add new modules to the list.
 * **EFB Telegram Master Channel (ETM)**  
   Author: [Eana Hufwe]  
   Channel ID: `blueset.telegram`  
-  Link: https://github.com/blueset/efb-telegram-master
+  Link: https://etm.1a23.studio
 
 # Slave Channels
 * **EFB WeChat Slave Channel (EWS)**  
   Author: [Eana Hufwe]  
   Channel ID: `blueset.wechat`  
-  Link: https://github.com/blueset/efb-wechat-slave
+  Link: https://ews.1a23.studio
 * **EFB Facebook Messenger Slave Channel (EFMS)**  
   Author: [Eana Hufwe]  
   Channel ID: `blueset.fbmessenger`  
-  Link: https://github.com/blueset/efb-fb-messenger-slave
+  Link: https://efms.1a23.studio
 * **EFB QQ Slave Channel**  
   Author: [Milkice]  
   Channel ID: `milkice.qq`  
@@ -26,7 +26,7 @@ Feel free to add new modules to the list.
 * **EFB GPG Middleware**  
   Author: [Eana Hufwe]  
   Middleware ID: `blueset.gpg`  
-  Link: https://github.com/blueset/efb-gpg-middleware
+  Link: https://egm.1a23.studio
 * **EFB Filter Middleware**  
   Author: Zhishan Zhang  
   Middleware ID: `zhangzhishan.filter`  
