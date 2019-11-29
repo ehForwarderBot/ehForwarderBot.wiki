@@ -1,5 +1,6 @@
 Donate to Eana Hufwe via the <kbd>:heart: Sponsor</kbd> button above. Thank you for helping towards a more sustainable open source community.
 
+* [Supporters on GitHub Sponsors](https://github.com/sponsors/blueset)
 * 绵绵: CNY 10.00
 * tolves&jiamin: CNY 40.00
 * DrayChou: CNY 2.33
