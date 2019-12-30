@@ -56,6 +56,21 @@ Feel free to add new modules to the list.
   Author: catbaron  
   Middleware ID: `catbaron.search_msg`  
   Link: https://github.com/catbaron0/efb-search_msg-middleware
+* **EFB Patch Middleware**  
+  Description: Patches to enhance EFB functionality.   
+  Author: Wolfsilver  
+  Middleware ID: `patch.PatchMiddleware`  
+  Link: https://github.com/efb-middleware/patch
+* **EFB Online Middleware**  
+  Description: Check if WeChat is still online.   
+  Author: Wolfsilver  
+  Middleware ID: `online.OnlineMiddleware`  
+  Link: https://github.com/efb-middleware/online
+* **EFB Notice Middleware**  
+  Description: Notice by @ in muted telegram group.   
+  Author: Wolfsilver  
+  Middleware ID: `notice.NoticeMiddleware`  
+  Link: https://github.com/efb-middleware/notice
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
