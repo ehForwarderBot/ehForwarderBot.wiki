@@ -34,3 +34,4 @@ Donate to Eana Hufwe via the <kbd>:heart: Sponsor</kbd> button above. Thank you 
 * Anonymous EFB User: CNY 22.64
 * 潜伏神经元: CNY 20.00
 * Anonymous EFB User(: CNY 23.33
+* Anonymous: USD 1.00 (GitHub sponsor matched)
