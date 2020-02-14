@@ -34,7 +34,7 @@ Feel free to add new modules to the list.
 * **EFB MsgBlocker Middleware**  
   Description: Manage filters and block some types of messages.  
   Author: catbaron  
-  Middleware ID: `catbaron.message_blocker`  
+  Middleware ID: `catbaron.msg_blocker`  
   Link: https://github.com/catbaron0/efb-msg_blocker-middleware
 * **EFB Sticker2Img Middleware**  
   Description: Convert stickers/png/gif to jpeg image.   
