@@ -46,6 +46,11 @@ Feel free to add new modules to the list.
   Author: catbaron  
   Middleware ID: `catbaron.link_preview`  
   Link: https://github.com/catbaron0/efb-link_preview-middleware
+* **EFB MPInstanceView Middleware**
+  Description: Enable instance view for links from official account of WeChat
+  Author: catbaron
+  Middleware ID: `catbaron.mp_instanceview`
+  Link: https://github.com/catbaron0/efb-mp-instanceview-middleware
 * **EFB VoiceRecog Middleware**  
   Description: Recognize content of voice messges.   
   Author: catbaron  
