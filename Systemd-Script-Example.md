@@ -19,7 +19,7 @@ ExecStart=/usr/local/bin/ehforwarderbot --verbose --profile=${EFB_PROFILE}
 Restart=on-abort
 KillSignal=SIGINT
 StandardOutput=journal
-StardardError=journal
+StandardError=journal
 
 [Install]
 WantedBy=multi-user.target
