@@ -36,7 +36,7 @@ Feel free to add new modules to the list.
   Author: catbaron  
   Middleware ID: `catbaron.msg_blocker`  
   Link: https://github.com/catbaron0/efb-msg_blocker-middleware
-* **EFB Sticker2Img Middleware**  
+* **EFB Sticker2Img Middleware(Deprecated)**  
   Description: Convert stickers/png/gif to jpeg image.   
   Author: catbaron  
   Middleware ID: `catbaron.sticker2img`  
@@ -47,10 +47,10 @@ Feel free to add new modules to the list.
   Middleware ID: `catbaron.link_preview`  
   Link: https://github.com/catbaron0/efb-link_preview-middleware
 * **EFB MPInstanceView Middleware**
-  Description: Enable instance view for links from official account of WeChat
-  Author: catbaron
-  Middleware ID: `catbaron.mp_instanceview`
-  Link: https://github.com/catbaron0/efb-mp-instanceview-middleware
+  Description: Enable instance view for links from official account of WeChat   
+  Author: catbaron   
+  Middleware ID: `catbaron.mp_instanceview`   
+  Link: https://github.com/catbaron0/efb-mp-instanceview-middleware   
 * **EFB VoiceRecog Middleware**  
   Description: Recognize content of voice messges.   
   Author: catbaron  
