@@ -65,17 +65,17 @@ Feel free to add new modules to the list.
   Description: Patches to enhance EFB functionality.   
   Author: Wolfsilver  
   Middleware ID: `patch.PatchMiddleware`  
-  Link: https://github.com/ehForwarderBot/patch
+  Link: https://github.com/ehForwarderBot/efb-patch-middleware
 * **EFB Online Middleware**  
   Description: Check if WeChat is still online.   
   Author: Wolfsilver  
   Middleware ID: `online.OnlineMiddleware`  
-  Link: https://github.com/ehForwarderBot/online
+  Link: https://github.com/ehForwarderBot/efb-online-middleware
 * **EFB Notice Middleware**  
   Description: Notice by @ in muted telegram group.   
   Author: Wolfsilver  
   Middleware ID: `notice.NoticeMiddleware`  
-  Link: https://github.com/ehForwarderBot/notice
+  Link: https://github.com/ehForwarderBot/efb-notice-middleware
 * **EFB Keyword Prompt Middleware**  
   Description: Notice the user through @ when a keyword is found in messages.  
   Author: Blueness Wen  
