@@ -77,7 +77,7 @@ Feel free to add new modules to the list.
   Middleware ID: `notice.NoticeMiddleware`  
   Link: https://github.com/ehForwarderBot/efb-notice-middleware
 * **EFB Keyword Prompt Middleware**  
-  Description: Notice the user through @-mentions when a keyword is found in messages.  
+  Description: Notify the user through @-mentions when a keyword is found in messages.  
   Author: Blueness Wen  
   Link: https://github.com/ehForwarderBot/efb-keyword_prompt-middleware
 
