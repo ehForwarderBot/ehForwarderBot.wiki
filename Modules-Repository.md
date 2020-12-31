@@ -35,32 +35,32 @@ Feel free to add new modules to the list.
   Description: Manage filters and block some types of messages.  
   Author: catbaron  
   Middleware ID: `catbaron.msg_blocker`  
-  Link: https://github.com/catbaron0/efb-msg_blocker-middleware
+  Link: https://github.com/ehForwarderBot/efb-msg_blocker-middleware
 * **EFB Sticker2Img Middleware(Deprecated)**  
   Description: Convert stickers/png/gif to jpeg image.   
   Author: catbaron  
   Middleware ID: `catbaron.sticker2img`  
-  Link: https://github.com/catbaron0/efb-sticker2img-middleware
+  Link: https://github.com/ehForwarderBot/efb-sticker2img-middleware
 * **EFB LinkPreview Middleware**  
   Description: Generate link preview for the first url in a message.   
   Author: catbaron  
   Middleware ID: `catbaron.link_preview`  
-  Link: https://github.com/catbaron0/efb-link_preview-middleware
+  Link: https://github.com/ehForwarderBot/efb-link_preview-middleware
 * **EFB MPInstanceView Middleware**  
   Description: Enable instance view for links from official account of WeChat   
   Author: catbaron   
-  Middleware ID: `catbaron.mp_instanceview`   
-  Link: https://github.com/catbaron0/efb-mp-instanceview-middleware   
+  Middleware ID: `catbaron.mp_instantview`   
+  Link: https://github.com/ehForwarderBot/efb-mp-instantview-middleware   
 * **EFB VoiceRecog Middleware**  
   Description: Recognize content of voice messges.   
   Author: catbaron  
   Middleware ID: `catbaron.voice_recog`  
-  Link: https://github.com/catbaron0/efb-voice_recog-middleware
+  Link: https://github.com/ehForwarderBot/efb-voice_recog-middleware
 * **EFB SearchMessage Middleware**  
   Description: Search message in chat history by key words (for Chinese).   
   Author: catbaron  
   Middleware ID: `catbaron.search_msg`  
-  Link: https://github.com/catbaron0/efb-search_msg-middleware
+  Link: https://github.com/ehForwarderBot/efb-search_msg-middleware
 * **EFB Patch Middleware**  
   Description: Patches to enhance EFB functionality.   
   Author: Wolfsilver  
