@@ -21,9 +21,9 @@ Feel free to add new modules to the list.
   Author: [Milkice]  
   Channel ID: `milkice.qq`  
   Link: https://github.com/milkice233/efb-qq-slave
-* **EFB Telegram Slave**
-  Author: [SharzyL]
-  Channel ID: `sharzy.telegram`
+* **EFB Telegram Slave**  
+  Author: [SharzyL]  
+  Channel ID: `sharzy.telegram`  
   Link: https://github.com/ehForwarderBot/efb-telegram-slave
 
 # Middlewares
@@ -127,4 +127,4 @@ Note that the authors or maintainers of the following resources can be different
 [bao3]: https://hub.docker.com/u/bao3
 [`scavin/docker-efbv2`]: https://hub.docker.com/r/scavin/docker-efbv2/
 [scavin]: https://hub.docker.com/u/scavin
-[sharzy]: https://github.com/sharzyl
+[SharzyL]: https://github.com/sharzyl
