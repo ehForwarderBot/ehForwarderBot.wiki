@@ -40,6 +40,11 @@ Feel free to add new modules to the list.
   Author: catbaron  
   Middleware ID: `catbaron.msg_blocker`  
   Link: https://github.com/ehForwarderBot/efb-msg_blocker-middleware
+* **EFB MsgFilter Middleware**  
+  Description: Filter Only Shoudao Message Only for EQS.  
+  Author: rileysoong  
+  Middleware ID: `rileysoong.msg_filter`  
+  Link: https://github.com/1ndeed/efb-msg-filter
 * **EFB Sticker2Img Middleware(Deprecated)**  
   Description: Convert stickers/png/gif to jpeg image.   
   Author: catbaron  
