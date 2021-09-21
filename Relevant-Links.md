@@ -3,6 +3,11 @@
 * [Idea: Group Chat Tunneling (Sync) with EH Forwarder Bot](https://blog.1a23.com/2017/01/28/Idea-Group-Chat-Tunneling-Sync-with-EH-Forwarder-Bot/)
 * ~~[EFB How-to: Send and Receive Messages from WeChat on Telegram (zh-CN)](https://blog.1a23.com/2017/01/09/EFB-How-to-Send-and-Receive-Messages-from-WeChat-on-Telegram-zh-CN/)~~ **(Out-dated)**
 
+## Helpful snippets
+- [Rotating log file config sample](https://github.com/ehForwarderBot/ehForwarderBot/wiki/Rotating-log-file-config-sample)
+- [Systemd Script Example](https://github.com/ehForwarderBot/ehForwarderBot/wiki/Systemd-Script-Example)
+- [Systemd template service](https://github.com/ehForwarderBot/ehForwarderBot/wiki/systemd-Template-Service)
+
 ## Demo modules
 - [`hhhhh.hhhhh.HHHHH`][hhhhh] (How the Heck are those Horrible Hobgoblins Haunting your ETM)  
   Example of how to monkey patch a specific channel using middleware.
