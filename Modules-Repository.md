@@ -20,7 +20,7 @@ Feel free to add new modules to the list.
 * **EFB QQ Slave Channel**  
   Author: [Milkice]  
   Channel ID: `milkice.qq`  
-  Link: https://github.com/milkice233/efb-qq-slave
+  Link: https://github.com/ehForwarderBot/efb-qq-slave
 * **EFB Telegram Slave**  
   Author: [SharzyL]  
   Channel ID: `sharzy.telegram`  
