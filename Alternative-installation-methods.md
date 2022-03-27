@@ -10,7 +10,7 @@ This is an incomplete list of alternative installation methods contributed by th
   Installs the latest version from GitHub, and a systemd service.  
   [Docs][aur-efb-git-docs].
 
-[modules repository]: https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository
+[modules repository]: https://github.com/blueset/ehForwarderBot/wiki/Modules-Repository
 [aur-efb-git]: https://aur.archlinux.org/packages/python-ehforwarderbot-git/
 [KeLiu]: https://github.com/specter119
 [aur-efb-git-docs]: https://github.com/blueset/ehForwarderBot/issues/165
