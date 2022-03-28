@@ -1,6 +1,6 @@
 Welcome to the EH Forwarder Bot wiki!
 
-All version 2-compatible channels and middlewares are available at [Modules repository](https://github.com/blueset/ehForwarderBot/wiki/Channels-Repository).
+All version 2-compatible channels and middlewares are available at [Modules repository](https://github.com/blueset/ehForwarderBot/wiki/Modules-Repository).
 
 This wiki is used for community-written articles and non-officially supported features. For documentations, please visit https://ehforwarderbot.readthedocs.io/ .
 
