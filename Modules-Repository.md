@@ -121,6 +121,8 @@ Note that the authors or maintainers of the following resources can be different
 * **[`haukeng/efb-wechat-docker`] (Docker-compose)**  
   Includes: Telegram Master, WeChat Slave  
   Maintained by [haukeng]
+* **[`chuangzhu/nixpkgs-ehforwarderbot`] (NixOS module)**  
+  Includes: *customizable*
 
 
 [`mikubill/efbwechat`]: https://hub.docker.com/r/mikubill/efbwechat
@@ -138,3 +140,4 @@ Note that the authors or maintainers of the following resources can be different
 [SharzyL]: https://github.com/sharzyl
 [`haukeng/efb-wechat-docker`]: https://github.com/haukeng/efb-wechat-docker
 [haukeng]: https://github.com/haukeng
+[`chuangzhu/nixpkgs-ehforwarderbot`]: https://github.com/chuangzhu/nixpkgs-ehforwarderbot
