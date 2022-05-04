@@ -93,6 +93,10 @@ Feel free to add new modules to the list.
   Description: A middleware work on EFB which can memtion the user while receiving a keyword in set.  
   Author: MatrixLau  
   Link: https://github.com/MatrixLau/efb-keyword_mention_middleware
+* **EFB SolitaireOptimize Middleware**  
+  Description: A middleware work on EFB which optimize solitaire messages.  
+  Author: MatrixLau  
+  Link: https://github.com/MatrixLau/efb-solitaire_optimize-middleware
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
