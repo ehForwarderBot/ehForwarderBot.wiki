@@ -97,6 +97,10 @@ Feel free to add new modules to the list.
   Description: A middleware work on EFB which optimize solitaire messages.  
   Author: MatrixLau  
   Link: https://github.com/MatrixLau/efb-solitaire_optimize-middleware
+* **EFB Keyword Reply Middleware**  
+  Description: A middleware work on EFB which make automatic reply based on keyword configured. 
+  Author: QQ-War 
+  Link: https://github.com/QQ-War/efb-keyword-reply.git
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
