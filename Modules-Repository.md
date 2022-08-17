@@ -2,6 +2,8 @@ This is a list of known modules for EH Forwarder Bot compatible with version 2.
 
 Feel free to add new modules to the list.
 
+If you want your project to join the `ehForwarderBot` organization on GitHub, please start a new thread at the [discussion forum][forum].
+
 # Master Channels
 * **EFB Telegram Master Channel (ETM)**  
   Author: [Eana Hufwe]  
@@ -136,7 +138,7 @@ Note that the authors or maintainers of the following resources can be different
 * **[`chuangzhu/nixpkgs-ehforwarderbot`] (NixOS module)**  
   Includes: *customizable*
 
-
+[forum]: https://github.com/ehForwarderBot/ehForwarderBot/discussions
 [`mikubill/efbwechat`]: https://hub.docker.com/r/mikubill/efbwechat
 [mikubill]: https://hub.docker.com/u/mikubill
 [`jemyzhang/docker-ehforwarderbot`]: https://github.com/jemyzhang/docker-ehforwarderbot
