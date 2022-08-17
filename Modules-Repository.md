@@ -90,18 +90,22 @@ If you want your project to join the `ehForwarderBot` organization on GitHub, pl
 * **EFB Keyword Prompt Middleware**  
   Description: Notify the user through @-mentions when a keyword is found in messages.  
   Author: Blueness Wen  
+  Middleware ID: `blueness.KeywordPromptMiddleware`  
   Link: https://github.com/ehForwarderBot/efb-keyword_prompt-middleware
 * **EFB KeywordMention Middleware**  
   Description: A middleware work on EFB which can memtion the user while receiving a keyword in set.  
   Author: MatrixLau  
+  Middleware ID: `keywordmention.MatrixLauMiddleware`  
   Link: https://github.com/MatrixLau/efb-keyword_mention_middleware
 * **EFB SolitaireOptimize Middleware**  
   Description: A middleware work on EFB which optimize solitaire messages.  
   Author: MatrixLau  
+  Middleware ID: `solitaire.MatrixLauMiddleware`  
   Link: https://github.com/MatrixLau/efb-solitaire_optimize-middleware
 * **EFB Keyword Reply Middleware**  
   Description: A middleware work on EFB which make automatic reply based on keyword configured.  
   Author: QQ-War  
+  Middleware ID: `honus.CuteCatiHttp`  
   Link: https://github.com/QQ-War/efb-keyword-reply.git
 
 [Eana Hufwe]: https://1a23.com
