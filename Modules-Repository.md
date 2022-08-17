@@ -100,8 +100,8 @@ If you want your project to join the `ehForwarderBot` organization on GitHub, pl
   Author: MatrixLau  
   Link: https://github.com/MatrixLau/efb-solitaire_optimize-middleware
 * **EFB Keyword Reply Middleware**  
-  Description: A middleware work on EFB which make automatic reply based on keyword configured. 
-  Author: QQ-War 
+  Description: A middleware work on EFB which make automatic reply based on keyword configured.  
+  Author: QQ-War  
   Link: https://github.com/QQ-War/efb-keyword-reply.git
 
 [Eana Hufwe]: https://1a23.com
