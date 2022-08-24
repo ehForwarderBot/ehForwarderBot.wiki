@@ -105,8 +105,13 @@ If you want your project to join the `ehForwarderBot` organization on GitHub, pl
 * **EFB Keyword Reply Middleware**  
   Description: A middleware work on EFB which make automatic reply based on keyword configured.  
   Author: QQ-War  
-  Middleware ID: `honus.CuteCatiHttp`  
+  Middleware ID: `QQ_War.keyword_reply`  
   Link: https://github.com/QQ-War/efb-keyword-reply.git
+* **EFB Message Merge Middleware**  
+  Description: A middleware work on EFB which make message merge based on keyword configured and for master send out message 
+  Author: QQ-War  
+  Middleware ID: `QQ_War.message_merge`  
+  Link: https://github.com/QQ-War/efb_message_merge.git
 
 [Eana Hufwe]: https://1a23.com
 [Milkice]: https://milkice.me
