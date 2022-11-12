@@ -146,6 +146,9 @@ Note that the authors or maintainers of the following resources can be different
   Maintained by [haukeng]
 * **[`chuangzhu/nixpkgs-ehforwarderbot`] (NixOS module)**  
   Includes: *customizable*
+* **[`ghcr.io/royxiang/ehforwarderbot`] (Docker image)**  
+  Includes: Telegram Master, WeChat Slave, QQ Slave  
+  Maintained by [RoyXiang]
 
 [forum]: https://github.com/ehForwarderBot/ehForwarderBot/discussions
 [`mikubill/efbwechat`]: https://hub.docker.com/r/mikubill/efbwechat
@@ -164,3 +167,5 @@ Note that the authors or maintainers of the following resources can be different
 [`haukeng/efb-wechat-docker`]: https://github.com/haukeng/efb-wechat-docker
 [haukeng]: https://github.com/haukeng
 [`chuangzhu/nixpkgs-ehforwarderbot`]: https://github.com/chuangzhu/nixpkgs-ehforwarderbot
+[`ghcr.io/royxiang/ehforwarderbot`]: https://github.com/RoyXiang/docker-ehforwarderbot/pkgs/container/ehforwarderbot
+[RoyXiang]: https://github.com/RoyXiang
