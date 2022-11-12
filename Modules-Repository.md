@@ -129,9 +129,6 @@ Note that the authors or maintainers of the following resources can be different
 * **[`jemyzhang/docker-ehforwarderbot`] (Dockerfile)**  
   Includes: Telegram Master, WeChat Slave  
   Maintained by [JemyZhang]
-* **[`tinyRatP/Docker-Hub/ehforwarderbot`] (Docker-compose)**  
-  Includes: Telegram Master, WeChat Slave, QQ Slave  
-  Maintained by [tinyRat]
 * **[`Earth-Online/efb-qq-coolq-docker`] (Docker-compose)**  
   Includes: Telegram Master, QQ Slave  
   Maintained by [地球online]
@@ -155,8 +152,6 @@ Note that the authors or maintainers of the following resources can be different
 [mikubill]: https://hub.docker.com/u/mikubill
 [`jemyzhang/docker-ehforwarderbot`]: https://github.com/jemyzhang/docker-ehforwarderbot
 [JemyZhang]: https://github.com/jemyzhang
-[`tinyRatP/Docker-Hub/ehforwarderbot`]: https://github.com/tinyRatP/Docker-Hub/tree/master/ehforwarderbot
-[tinyRat]: https://github.com/tinyRatP
 [`Earth-Online/efb-qq-coolq-docker`]: https://github.com/Earth-Online/efb-qq-coolq-docker
 [地球online]: https://github.com/Earth-Online
 [`bao3/ehforwarderbot2wechat`]: https://hub.docker.com/r/bao3/ehforwarderbot2wechat
