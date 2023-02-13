@@ -9,6 +9,10 @@ If you want your project to join the `ehForwarderBot` organization on GitHub, pl
   Author: [Eana Hufwe]  
   Channel ID: `blueset.telegram`  
   Link: https://etm.1a23.studio
+* **EFB Parabox Master (EPM)**  
+  Author: ojhdt  
+  Channel ID: `ojhdt.parabox`  
+  Link: https://github.com/ehForwarderBot/efb-parabox-master
 
 # Slave Channels
 * **EFB WeChat Slave Channel (EWS)**  
@@ -27,6 +31,10 @@ If you want your project to join the `ehForwarderBot` organization on GitHub, pl
   Author: [SharzyL]  
   Channel ID: `sharzy.telegram`  
   Link: https://github.com/ehForwarderBot/efb-telegram-slave
+* **EFB WeChat ComWeChat Slave Channel**  
+  Author: 0honus0  
+  Channel ID: `honus.comwechat`  
+  Link: https://github.com/ehForwarderBot/efb-wechat-comwechat-slave
 
 # Middlewares
 * **EFB GPG Middleware**  
