@@ -146,6 +146,9 @@ Note that the authors or maintainers of the following resources can be different
 * **[`scavin/docker-efbv2`] (Docker image)**  
   Includes: Telegram Master, WeChat Slave  
   Maintained by [scavin]
+* **[`scavin/docker-efbv2-arm64`] (Docker-compose)**  
+  Includes: Telegram Master, WeChat Slave  
+  Maintained by [scavin]
 * **[`haukeng/efb-wechat-docker`] (Docker-compose)**  
   Includes: Telegram Master, WeChat Slave  
   Maintained by [haukeng]
@@ -165,6 +168,7 @@ Note that the authors or maintainers of the following resources can be different
 [`bao3/ehforwarderbot2wechat`]: https://hub.docker.com/r/bao3/ehforwarderbot2wechat
 [bao3]: https://hub.docker.com/u/bao3
 [`scavin/docker-efbv2`]: https://hub.docker.com/r/scavin/docker-efbv2/
+[`scavin/docker-efbv2-arm64`]: https://hub.docker.com/r/scavin/docker-efbv2-arm64/
 [scavin]: https://hub.docker.com/u/scavin
 [SharzyL]: https://github.com/sharzyl
 [`haukeng/efb-wechat-docker`]: https://github.com/haukeng/efb-wechat-docker
